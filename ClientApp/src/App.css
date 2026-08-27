@@ -1,0 +1,66 @@
+.chat {
+    width: min(800px, 90%);
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+}
+
+.status {
+    color: #555;
+}
+
+.identity,
+form {
+    display: flex;
+    gap: 16px;
+    align-items: end;
+    margin-bottom: 24px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+input,
+select,
+button {
+    padding: 10px;
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+    button:disabled {
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.announcements {
+    padding: 16px;
+    margin-bottom: 24px;
+    border: 2px solid #d89b00;
+    border-radius: 8px;
+    background: #fff8dc;
+    color: #222;
+}
+
+.message-list {
+    min-height: 150px;
+    padding: 16px 32px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.error {
+    color: #b00020;
+    font-weight: bold;
+}

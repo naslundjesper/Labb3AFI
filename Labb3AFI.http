@@ -1,0 +1,6 @@
+@Labb3AFI_HostAddress = http://localhost:5051
+
+GET {{Labb3AFI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
